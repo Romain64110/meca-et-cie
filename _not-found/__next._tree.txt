@@ -1,0 +1,4 @@
+:HL["/meca-et-cie/_next/static/chunks/2_ywa9o2l6cjz.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"lc0-rf5q-LUj7Ufnxqdlm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

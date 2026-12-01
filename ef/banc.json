@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-24",
+  "poste": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, 32 Go",
+  "mesures": [
+    {
+      "piece": "arbre",
+      "finesse": "grossier",
+      "duree_ms": 1697,
+      "budget_ms": 2000,
+      "tetraedres": 10864,
+      "inconnues": 50016,
+      "iterations": 28,
+      "temps_ms": [
+        32,
+        265,
+        489,
+        876,
+        29
+      ],
+      "sigma_MPa": 80.9
+    },
+    {
+      "piece": "arbre",
+      "finesse": "moyen",
+      "duree_ms": 3717,
+      "budget_ms": 5000,
+      "tetraedres": 16848,
+      "inconnues": 76497,
+      "iterations": 44,
+      "temps_ms": [
+        17,
+        219,
+        588,
+        2835,
+        57
+      ],
+      "sigma_MPa": 81.2
+    },
+    {
+      "piece": "arbre",
+      "finesse": "fin",
+      "duree_ms": 6349,
+      "budget_ms": 20000,
+      "tetraedres": 24120,
+      "inconnues": 108402,
+      "iterations": 60,
+      "temps_ms": [
+        32,
+        395,
+        781,
+        5065,
+        75
+      ],
+      "sigma_MPa": 81.8
+    },
+    {
+      "piece": "tube",
+      "finesse": "grossier",
+      "duree_ms": 1386,
+      "budget_ms": 3000,
+      "tetraedres": 6468,
+      "inconnues": 39690,
+      "iterations": 34,
+      "temps_ms": [
+        10,
+        106,
+        658,
+        596,
+        15
+      ],
+      "sigma_MPa": 387.2
+    },
+    {
+      "piece": "tube",
+      "finesse": "moyen",
+      "duree_ms": 4347,
+      "budget_ms": 8000,
+      "tetraedres": 18480,
+      "inconnues": 112140,
+      "iterations": 40,
+      "temps_ms": [
+        16,
+        241,
+        1868,
+        2174,
+        46
+      ],
+      "sigma_MPa": 391.5
+    },
+    {
+      "piece": "ipe",
+      "finesse": "grossier",
+      "duree_ms": 700,
+      "budget_ms": 3000,
+      "tetraedres": 3240,
+      "inconnues": 19995,
+      "iterations": 44,
+      "temps_ms": [
+        3,
+        42,
+        227,
+        420,
+        9
+      ],
+      "sigma_MPa": 54.2
+    },
+    {
+      "piece": "ipe",
+      "finesse": "moyen",
+      "duree_ms": 4239,
+      "budget_ms": 8000,
+      "tetraedres": 11832,
+      "inconnues": 69561,
+      "iterations": 57,
+      "temps_ms": [
+        9,
+        137,
+        1408,
+        2660,
+        25
+      ],
+      "sigma_MPa": 62.3
+    },
+    {
+      "piece": "eprouvette",
+      "finesse": "grossier",
+      "duree_ms": 901,
+      "budget_ms": 2000,
+      "tetraedres": 2972,
+      "inconnues": 19122,
+      "iterations": 60,
+      "temps_ms": [
+        269,
+        37,
+        108,
+        479,
+        7
+      ],
+      "sigma_MPa": 60.1
+    },
+    {
+      "piece": "eprouvette",
+      "finesse": "moyen",
+      "duree_ms": 911,
+      "budget_ms": 3000,
+      "tetraedres": 3026,
+      "inconnues": 19479,
+      "iterations": 50,
+      "temps_ms": [
+        240,
+        61,
+        146,
+        455,
+        8
+      ],
+      "sigma_MPa": 60.2
+    },
+    {
+      "piece": "eprouvette",
+      "finesse": "fin",
+      "duree_ms": 3005,
+      "budget_ms": 6000,
+      "tetraedres": 6436,
+      "inconnues": 38592,
+      "iterations": 49,
+      "temps_ms": [
+        878,
+        264,
+        653,
+        1195,
+        14
+      ],
+      "sigma_MPa": 61.8
+    },
+    {
+      "piece": "cale",
+      "finesse": "grossier",
+      "duree_ms": 17874,
+      "budget_ms": 20000,
+      "tetraedres": 59777,
+      "inconnues": 263472,
+      "iterations": 37,
+      "temps_ms": [
+        5928,
+        1445,
+        3881,
+        6408,
+        207
+      ],
+      "sigma_MPa": 277.9
+    },
+    {
+      "piece": "cale",
+      "finesse": "moyen",
+      "duree_ms": 31610,
+      "budget_ms": 45000,
+      "tetraedres": 169031,
+      "inconnues": 715347,
+      "iterations": 35,
+      "temps_ms": [
+        6401,
+        3509,
+        6555,
+        14678,
+        457
+      ],
+      "sigma_MPa": 347.4
+    }
+  ]
+}
